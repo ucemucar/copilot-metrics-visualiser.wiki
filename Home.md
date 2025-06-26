@@ -1,6 +1,6 @@
 Welcome to the copilot-metrics-visualiser wiki!
 
-This project is a web-based dashboard designed to visualize GitHub Copilot metrics for organizations. It provides insights into usage statistics, such as acceptance rates, suggestion counts, and user activity, helping organizations monitor and evaluate their adoption of GitHub Copilot. The dashboard features interactive charts and sortable tables to present the data in an accessible and actionable format.****
+This project is a web-based dashboard designed to visualize GitHub Copilot metrics for organizations. It provides insights into usage statistics, such as acceptance rates, suggestion counts, and user activity, helping organizations monitor and evaluate their adoption of GitHub Copilot. The dashboard features interactive charts and sortable tables to present the data in an accessible and actionable format.
 
 ### Overview Dashboard 
 
